@@ -1,0 +1,10 @@
+[Unit]
+Description=cinema-genie digest deploy
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=YOUR_USER
+WorkingDirectory=/path/to/cinema-genie
+ExecStart=/path/to/cinema-genie/deploy.sh

@@ -1,0 +1,11 @@
+.env
+digest_preview.html
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.DS_Store
+.claude/
+.deploy.lock
+CLAUDE.local.md

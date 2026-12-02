@@ -1,0 +1,15 @@
+[Unit]
+Description=cinema-genie manual refresh trigger (127.0.0.1:8787)
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USER
+WorkingDirectory=/path/to/cinema-genie
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/path/to/cinema-genie/venv/bin/python /path/to/cinema-genie/trigger_server.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
